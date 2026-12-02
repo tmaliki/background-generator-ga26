@@ -1,0 +1,10 @@
+# Fichiers système à ignorer
+.env
+.DS_Store
+
+# IDE et éditeurs
+.vscode/
+.idea/
+
+# Node.js / projets JS
+node_modules/
